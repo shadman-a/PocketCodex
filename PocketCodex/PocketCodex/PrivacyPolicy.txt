@@ -1,0 +1,15 @@
+PocketCodex Privacy Policy
+
+PocketCodex is an independent iPhone and iPad client that connects over SSH to a Mac you configure. PocketCodex does not create a separate account, run a relay for your traffic, or use an advertising or analytics integration.
+
+YOUR IPHONE OR IPAD
+The app saves the connection settings you enter, project names and paths, and app preferences on your device. It keeps a limited offline copy of recent chats and project information, along with drafts or queued prompts. Its SSH private key is stored in the device Keychain and is not sent to your Mac. The app stores local connection logs for troubleshooting, which can contain error details returned by your Mac. Reply alerts are generated on the device; their alert text does not include your prompts or responses.
+
+YOUR MAC AND CODEX
+When you connect, the app exchanges project and conversation information with your selected Mac through an encrypted, host-verified SSH connection. Prompts you send are passed to Codex running on that Mac. Your Mac may retain Codex history and session diagnostics. Any onward processing by Codex is governed by your Codex account settings, workplace policies where applicable, and OpenAI’s applicable terms and privacy policy. The app does not send your prompts to a PocketCodex-operated service.
+
+YOUR CHOICES
+You can disconnect from a Mac and disable notifications in Connection settings. You can remove the app’s public key from the Mac’s authorized SSH keys to revoke future access. Deleting the app removes its local app data; it does not erase Mac-side Codex history or remove the public key from your Mac. To remove Mac-side data, manage it on that Mac or with the applicable Codex account controls. If you contact support, share only the details needed to help with your request.
+
+CONTACT
+For questions about this policy, contact Shadman Ahmed at shadman@shadman.cc.
