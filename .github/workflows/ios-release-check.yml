@@ -1,0 +1,21 @@
+name: PocketCodex iOS release check
+on:
+  push:
+    branches: [release/app-store-prep]
+permissions:
+  contents: read
+concurrency:
+  group: pocketcodex-ios-release-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  unsigned-simulator:
+    runs-on: xcode-27
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check Xcode
+        run: xcodebuild -version
+      - name: Verify release build and resources
+        run: bash Scripts/check-ios-release.sh
