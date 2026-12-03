@@ -1,0 +1,201 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {};
+  objectVersion = 60;
+  objects = {
+/* Begin PBXBuildFile section */
+    EABFD1CD3F51442CAE8A8911 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58EC8176D2CA438F8D4ED771 /* ChatView.swift */; };
+    72AEF16A39A54A8C85C5B8C3 /* CodexConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C858A74114A47F0AA640F69 /* CodexConnection.swift */; };
+    8581E592E6CE4428A009B7D4 /* ConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECFAEA08A41D4B92AC5D25BB /* ConnectionView.swift */; };
+    47C57F270C63495E8525C9F2 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = C57F0FEF37284023A41988E0 /* Models.swift */; };
+    176883D62A3545F3B0D30A4A /* PocketCodexApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B3F94063FB64C95A6B9A9ED /* PocketCodexApp.swift */; };
+    53B06520AF084A4B992A6F0D /* PocketStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8018FB60FA64361991468CD /* PocketStore.swift */; };
+    E5D61522AF1B46CFAFA0E075 /* ProjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24B0B961CF6D4833AD5267E3 /* ProjectsView.swift */; };
+    157787B7490D4805A216F162 /* SSHKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDF568981339461394FAD7D7 /* SSHKeys.swift */; };
+    8EFA48B442DF48C6B46FC1E2 /* ThreadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDB3884CCE4C4D2899AB93FC /* ThreadsView.swift */; };
+    A23AE99F3F8E43BFACB3B197 /* Citadel in Frameworks */ = {isa = PBXBuildFile; productRef = 0FDE4990B9644CEA9C36F500 /* Citadel */; };
+    B53B3001293142549A825F3B /* NIOSSH in Frameworks */ = {isa = PBXBuildFile; productRef = 904210829C584D09A7A3AF48 /* NIOSSH */; };
+    DCAE4BC60B314586AA0A11FF /* Crypto in Frameworks */ = {isa = PBXBuildFile; productRef = AE52136CBCDE407AB8118E63 /* Crypto */; };
+    3340F02D043A4466AA6B3A30 /* NIO in Frameworks */ = {isa = PBXBuildFile; productRef = 5DCAE27B7BE843B4B7AA896F /* NIO */; };
+    A00100000000000000000001 /* RunAlerts.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00100000000000000000002 /* RunAlerts.swift */; };
+    A00200000000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000002 /* Assets.xcassets */; };
+    A00300000000000000000001 /* pocket_codex_bridge.py in Resources */ = {isa = PBXBuildFile; fileRef = A00300000000000000000002; };
+    A00400000000000000000001 /* LocalCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00400000000000000000002; };
+    A00500000000000000000001 /* ChatPanels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00500000000000000000002; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+    58EC8176D2CA438F8D4ED771 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+    3C858A74114A47F0AA640F69 /* CodexConnection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodexConnection.swift; sourceTree = "<group>"; };
+    ECFAEA08A41D4B92AC5D25BB /* ConnectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionView.swift; sourceTree = "<group>"; };
+    C57F0FEF37284023A41988E0 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+    2B3F94063FB64C95A6B9A9ED /* PocketCodexApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PocketCodexApp.swift; sourceTree = "<group>"; };
+    E8018FB60FA64361991468CD /* PocketStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PocketStore.swift; sourceTree = "<group>"; };
+    24B0B961CF6D4833AD5267E3 /* ProjectsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectsView.swift; sourceTree = "<group>"; };
+    FDF568981339461394FAD7D7 /* SSHKeys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHKeys.swift; sourceTree = "<group>"; };
+    CDB3884CCE4C4D2899AB93FC /* ThreadsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThreadsView.swift; sourceTree = "<group>"; };
+    83CD1B0698E0454582C39D09 /* PocketCodex.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PocketCodex.app; sourceTree = BUILT_PRODUCTS_DIR; };
+    A00100000000000000000002 /* RunAlerts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunAlerts.swift; sourceTree = "<group>"; };
+    A00200000000000000000002 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+    A00300000000000000000002 /* pocket_codex_bridge.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = MacBridge/pocket_codex_bridge.py; sourceTree = "<group>"; };
+    A00400000000000000000002 /* LocalCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalCache.swift; sourceTree = "<group>"; };
+    A00500000000000000000002 /* ChatPanels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatPanels.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+/* Begin PBXFrameworksBuildPhase section */
+    E9B5194D52FE4E97BFC3B825 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (
+        A23AE99F3F8E43BFACB3B197 /* Citadel in Frameworks */,
+        B53B3001293142549A825F3B /* NIOSSH in Frameworks */,
+        DCAE4BC60B314586AA0A11FF /* Crypto in Frameworks */,
+        3340F02D043A4466AA6B3A30 /* NIO in Frameworks */,
+    ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXGroup section */
+    088133FBA460476EB6DDEA23 = {isa = PBXGroup; children = ( A00300000000000000000002 /* pocket_codex_bridge.py */, D0DDF65F0FC046608AE41117 /* PocketCodex */, A55C7DB0F64A4EF883BA62D3 /* Products */ ); sourceTree = "<group>"; };
+    D0DDF65F0FC046608AE41117 /* PocketCodex */ = {isa = PBXGroup; children = (
+        58EC8176D2CA438F8D4ED771 /* ChatView.swift */,
+        3C858A74114A47F0AA640F69 /* CodexConnection.swift */,
+        ECFAEA08A41D4B92AC5D25BB /* ConnectionView.swift */,
+        C57F0FEF37284023A41988E0 /* Models.swift */,
+        2B3F94063FB64C95A6B9A9ED /* PocketCodexApp.swift */,
+        E8018FB60FA64361991468CD /* PocketStore.swift */,
+        24B0B961CF6D4833AD5267E3 /* ProjectsView.swift */,
+        FDF568981339461394FAD7D7 /* SSHKeys.swift */,
+        CDB3884CCE4C4D2899AB93FC /* ThreadsView.swift */,
+        A00100000000000000000002 /* RunAlerts.swift */,
+        A00200000000000000000002 /* Assets.xcassets */,
+        A00400000000000000000002 /* LocalCache.swift */,
+        A00500000000000000000002 /* ChatPanels.swift */,
+    ); path = PocketCodex; sourceTree = "<group>"; };
+    A55C7DB0F64A4EF883BA62D3 /* Products */ = {isa = PBXGroup; children = (83CD1B0698E0454582C39D09 /* PocketCodex.app */,); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+    DBEAC0333F234465B47D55BA /* PocketCodex */ = {
+       isa = PBXNativeTarget;
+       buildConfigurationList = 4552BC7994A646F9AC8EB0FD /* Build configuration list for PBXNativeTarget "PocketCodex" */;
+       buildPhases = ( 30EAC7EE207F470EA03C39EC /* Sources */, E9B5194D52FE4E97BFC3B825 /* Frameworks */, 5D2D0202B064410ABF231CC2 /* Resources */ );
+       buildRules = (); dependencies = (); name = PocketCodex;
+       packageProductDependencies = (
+           0FDE4990B9644CEA9C36F500 /* Citadel */,
+           904210829C584D09A7A3AF48 /* NIOSSH */,
+           AE52136CBCDE407AB8118E63 /* Crypto */,
+           5DCAE27B7BE843B4B7AA896F /* NIO */,
+       );
+       productName = PocketCodex; productReference = 83CD1B0698E0454582C39D09 /* PocketCodex.app */; productType = "com.apple.product-type.application";
+    };
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+    657AB2970257482792516971 /* Project object */ = {
+      isa = PBXProject; attributes = {
+        BuildIndependentTargetsInParallel = 1;
+        LastUpgradeCheck = 1600;
+        TargetAttributes = { DBEAC0333F234465B47D55BA = { CreatedOnToolsVersion = 16.0; }; };
+      };
+      buildConfigurationList = 3063F3BC1AAF4041B7407F97 /* Build configuration list for PBXProject */;
+      compatibilityVersion = "Xcode 16.0"; developmentRegion = en; hasScannedForEncodings = 0;
+      knownRegions = ( en, Base );
+      mainGroup = 088133FBA460476EB6DDEA23;
+      packageReferences = (
+           89400F0FFE09425985B28CA7 /* XCRemoteSwiftPackageReference "Citadel" */,
+           E68ECFCBD9894BD9993C561E /* XCRemoteSwiftPackageReference "NIOSSH" */,
+           D97D2BD91D8E4DBE98A77FD2 /* XCRemoteSwiftPackageReference "Crypto" */,
+           7176DE34E8544DFF86127B07 /* XCRemoteSwiftPackageReference "NIO" */,
+      );
+      productRefGroup = A55C7DB0F64A4EF883BA62D3;
+      projectDirPath = ""; projectRoot = "";
+      targets = (DBEAC0333F234465B47D55BA /* PocketCodex */,);
+    };
+/* End PBXProject section */
+/* Begin PBXResourcesBuildPhase section */
+    5D2D0202B064410ABF231CC2 /* Resources */ = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A00300000000000000000001 /* pocket_codex_bridge.py in Resources */, A00200000000000000000001 /* Assets.xcassets in Resources */,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+    30EAC7EE207F470EA03C39EC /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+       A00500000000000000000001 /* ChatPanels.swift in Sources */,
+       A00400000000000000000001 /* LocalCache.swift in Sources */,
+       A00100000000000000000001 /* RunAlerts.swift in Sources */,
+       EABFD1CD3F51442CAE8A8911 /* ChatView.swift in Sources */,
+       72AEF16A39A54A8C85C5B8C3 /* CodexConnection.swift in Sources */,
+       8581E592E6CE4428A009B7D4 /* ConnectionView.swift in Sources */,
+       47C57F270C63495E8525C9F2 /* Models.swift in Sources */,
+       176883D62A3545F3B0D30A4A /* PocketCodexApp.swift in Sources */,
+       53B06520AF084A4B992A6F0D /* PocketStore.swift in Sources */,
+       E5D61522AF1B46CFAFA0E075 /* ProjectsView.swift in Sources */,
+       157787B7490D4805A216F162 /* SSHKeys.swift in Sources */,
+       8EFA48B442DF48C6B46FC1E2 /* ThreadsView.swift in Sources */,
+    ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+/* Begin XCBuildConfiguration section */
+    1D9EF8AE9F8243658CA96A5A /* Debug */ = {isa = XCBuildConfiguration;       buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CODE_SIGN_STYLE = Automatic; DEBUG_INFORMATION_FORMAT = dwarf; GCC_C_LANGUAGE_STANDARD = gnu17; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Debug; };
+    412FF60D9B04401289C7C125 /* Release */ = {isa = XCBuildConfiguration;       buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CODE_SIGN_STYLE = Automatic; DEBUG_INFORMATION_FORMAT = dwarf; GCC_C_LANGUAGE_STANDARD = gnu17; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Release; };
+    A92847CBF4004056938EC149 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+       ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+       ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+       CLANG_ENABLE_MODULES = YES;
+       CODE_SIGN_STYLE = Automatic;
+       CURRENT_PROJECT_VERSION = 1;
+       DEVELOPMENT_TEAM = "";
+       GENERATE_INFOPLIST_FILE = YES;
+       INFOPLIST_FILE = PocketCodex/Info.plist;
+       INFOPLIST_KEY_CFBundleDisplayName = "Pocket Codex";
+       INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+       INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Connect to your own Mac over SSH to run Codex.";
+       INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+       INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+       INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+       INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+       IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+       MARKETING_VERSION = 0.1.0;
+       PRODUCT_BUNDLE_IDENTIFIER = cc.shadman.pocketcodex;
+       PRODUCT_NAME = "$(TARGET_NAME)";
+       SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+       SWIFT_EMIT_LOC_STRINGS = YES;
+       SWIFT_VERSION = 5.0;
+       TARGETED_DEVICE_FAMILY = "1,2";
+       SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+       SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+    }; name = Debug; };
+    3109FD2B91CC498880887E50 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+       ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+       ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+       CLANG_ENABLE_MODULES = YES;
+       CODE_SIGN_STYLE = Automatic;
+       CURRENT_PROJECT_VERSION = 1;
+       DEVELOPMENT_TEAM = "";
+       GENERATE_INFOPLIST_FILE = YES;
+       INFOPLIST_FILE = PocketCodex/Info.plist;
+       INFOPLIST_KEY_CFBundleDisplayName = "Pocket Codex";
+       INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+       INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Connect to your own Mac over SSH to run Codex.";
+       INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+       INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+       INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+       INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+       IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+       MARKETING_VERSION = 0.1.0;
+       PRODUCT_BUNDLE_IDENTIFIER = cc.shadman.pocketcodex;
+       PRODUCT_NAME = "$(TARGET_NAME)";
+       SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+       SWIFT_EMIT_LOC_STRINGS = YES;
+       SWIFT_VERSION = 5.0;
+       TARGETED_DEVICE_FAMILY = "1,2";
+    }; name = Release; };
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+    3063F3BC1AAF4041B7407F97 /* Build configuration list for PBXProject */ = {isa = XCConfigurationList; buildConfigurations = (1D9EF8AE9F8243658CA96A5A /* Debug */, 412FF60D9B04401289C7C125 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    4552BC7994A646F9AC8EB0FD /* Build configuration list for PBXNativeTarget */ = {isa = XCConfigurationList; buildConfigurations = (A92847CBF4004056938EC149 /* Debug */, 3109FD2B91CC498880887E50 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+/* Begin XCRemoteSwiftPackageReference section */
+    89400F0FFE09425985B28CA7 /* XCRemoteSwiftPackageReference "Citadel" */ = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/orlandos-nl/Citadel.git"; requirement = {kind = upToNextMinorVersion; minimumVersion = 0.12.1; }; };
+    E68ECFCBD9894BD9993C561E /* XCRemoteSwiftPackageReference "NIOSSH" */ = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/Wellz26/swift-nio-ssh.git"; requirement = {kind = upToNextMinorVersion; minimumVersion = 0.3.4; }; };
+    D97D2BD91D8E4DBE98A77FD2 /* XCRemoteSwiftPackageReference "Crypto" */ = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/apple/swift-crypto.git"; requirement = {kind = upToNextMinorVersion; minimumVersion = 3.12.3; }; };
+    7176DE34E8544DFF86127B07 /* XCRemoteSwiftPackageReference "NIO" */ = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/apple/swift-nio.git"; requirement = {kind = upToNextMinorVersion; minimumVersion = 2.81.0; }; };
+/* End XCRemoteSwiftPackageReference section */
+/* Begin XCSwiftPackageProductDependency section */
+    0FDE4990B9644CEA9C36F500 /* Citadel */ = { isa = XCSwiftPackageProductDependency; package = 89400F0FFE09425985B28CA7 /* Citadel */; productName = Citadel; };
+    904210829C584D09A7A3AF48 /* NIOSSH */ = { isa = XCSwiftPackageProductDependency; package = E68ECFCBD9894BD9993C561E /* NIOSSH */; productName = NIOSSH; };
+    AE52136CBCDE407AB8118E63 /* Crypto */ = { isa = XCSwiftPackageProductDependency; package = D97D2BD91D8E4DBE98A77FD2 /* Crypto */; productName = Crypto; };
+    5DCAE27B7BE843B4B7AA896F /* NIO */ = { isa = XCSwiftPackageProductDependency; package = 7176DE34E8544DFF86127B07 /* NIO */; productName = NIO; };
+/* End XCSwiftPackageProductDependency section */
+  };
+  rootObject = 657AB2970257482792516971 /* Project object */;
+}
