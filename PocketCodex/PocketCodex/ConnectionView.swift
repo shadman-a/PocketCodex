@@ -8,6 +8,14 @@ struct ConnectionView: View {
     @State private var publicKey = ""
     @ObservedObject private var alerts = RunAlerts.shared
 
+    private static var privacyPolicy: String {
+        guard let url = Bundle.main.url(forResource: "PrivacyPolicy", withExtension: "txt"),
+              let policy = try? String(contentsOf: url, encoding: .utf8) else {
+            return "The privacy policy could not be opened."
+        }
+        return policy
+    }
+
     var body: some View {
         NavigationStack {
             Form {
@@ -82,6 +90,18 @@ struct ConnectionView: View {
                     .disabled(store.connecting || store.host.hostname.isEmpty || store.host.username.isEmpty || store.host.hostPublicKey.isEmpty)
                 } footer: {
                     Text("Connects over pinned SSH. Persistent sessions use a private Unix socket on the Mac, with no network listener. Requires a signed-in Codex CLI with Unix-socket support.")
+                }
+                Section("About") {
+                    NavigationLink("Privacy Policy") {
+                        ScrollView {
+                            Text(Self.privacyPolicy)
+                                .textSelection(.enabled)
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                                .padding()
+                        }
+                        .navigationTitle("Privacy Policy")
+                        .navigationBarTitleDisplayMode(.inline)
+                    }
                 }
             }
             .navigationTitle("Connection")

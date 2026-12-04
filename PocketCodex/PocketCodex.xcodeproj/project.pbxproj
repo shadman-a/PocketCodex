@@ -23,6 +23,8 @@
     A00300000000000000000001 /* pocket_codex_bridge.py in Resources */ = {isa = PBXBuildFile; fileRef = A00300000000000000000002; };
     A00400000000000000000001 /* LocalCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00400000000000000000002; };
     A00500000000000000000001 /* ChatPanels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00500000000000000000002; };
+    A00600000000000000000001 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A00600000000000000000002 /* PrivacyInfo.xcprivacy */; };
+    A00700000000000000000001 /* PrivacyPolicy.txt in Resources */ = {isa = PBXBuildFile; fileRef = A00700000000000000000002 /* PrivacyPolicy.txt */; };
 /* End PBXBuildFile section */
 /* Begin PBXFileReference section */
     58EC8176D2CA438F8D4ED771 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
@@ -40,6 +42,8 @@
     A00300000000000000000002 /* pocket_codex_bridge.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = MacBridge/pocket_codex_bridge.py; sourceTree = "<group>"; };
     A00400000000000000000002 /* LocalCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalCache.swift; sourceTree = "<group>"; };
     A00500000000000000000002 /* ChatPanels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatPanels.swift; sourceTree = "<group>"; };
+    A00600000000000000000002 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+    A00700000000000000000002 /* PrivacyPolicy.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = PrivacyPolicy.txt; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 /* Begin PBXFrameworksBuildPhase section */
     E9B5194D52FE4E97BFC3B825 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (
@@ -65,6 +69,8 @@
         A00200000000000000000002 /* Assets.xcassets */,
         A00400000000000000000002 /* LocalCache.swift */,
         A00500000000000000000002 /* ChatPanels.swift */,
+        A00600000000000000000002 /* PrivacyInfo.xcprivacy */,
+        A00700000000000000000002 /* PrivacyPolicy.txt */,
     ); path = PocketCodex; sourceTree = "<group>"; };
     A55C7DB0F64A4EF883BA62D3 /* Products */ = {isa = PBXGroup; children = (83CD1B0698E0454582C39D09 /* PocketCodex.app */,); name = Products; sourceTree = "<group>"; };
 /* End PBXGroup section */
@@ -106,7 +112,7 @@
     };
 /* End PBXProject section */
 /* Begin PBXResourcesBuildPhase section */
-    5D2D0202B064410ABF231CC2 /* Resources */ = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A00300000000000000000001 /* pocket_codex_bridge.py in Resources */, A00200000000000000000001 /* Assets.xcassets in Resources */,); runOnlyForDeploymentPostprocessing = 0; };
+    5D2D0202B064410ABF231CC2 /* Resources */ = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A00300000000000000000001 /* pocket_codex_bridge.py in Resources */, A00200000000000000000001 /* Assets.xcassets in Resources */, A00600000000000000000001 /* PrivacyInfo.xcprivacy in Resources */, A00700000000000000000001 /* PrivacyPolicy.txt in Resources */,); runOnlyForDeploymentPostprocessing = 0; };
 /* End PBXResourcesBuildPhase section */
 /* Begin PBXSourcesBuildPhase section */
     30EAC7EE207F470EA03C39EC /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
