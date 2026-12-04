@@ -35,3 +35,12 @@ jobs:
             test -s "$app/$resource"
           done
           plutil -lint "$archive/Info.plist" "$app/Info.plist" "$app/PrivacyInfo.xcprivacy"
+      - name: Pack the archive with its executable permissions
+        run: tar -czf "$RUNNER_TEMP/PocketCodex-unsigned.xcarchive.tar.gz" -C "$RUNNER_TEMP" PocketCodex.xcarchive
+      - name: Retain the unsigned archive in this private repository
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: ${{ runner.temp }}/PocketCodex-unsigned.xcarchive.tar.gz
+          archive: false
+          if-no-files-found: error
+          retention-days: 7
