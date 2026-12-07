@@ -23,6 +23,7 @@
     A00300000000000000000001 /* pocket_codex_bridge.py in Resources */ = {isa = PBXBuildFile; fileRef = A00300000000000000000002; };
     A00400000000000000000001 /* LocalCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00400000000000000000002; };
     A00500000000000000000001 /* ChatPanels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00500000000000000000002; };
+    A00600000000000000000001 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A00600000000000000000002; };
 /* End PBXBuildFile section */
 /* Begin PBXFileReference section */
     58EC8176D2CA438F8D4ED771 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
@@ -40,6 +41,7 @@
     A00300000000000000000002 /* pocket_codex_bridge.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = MacBridge/pocket_codex_bridge.py; sourceTree = "<group>"; };
     A00400000000000000000002 /* LocalCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalCache.swift; sourceTree = "<group>"; };
     A00500000000000000000002 /* ChatPanels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatPanels.swift; sourceTree = "<group>"; };
+    A00600000000000000000002 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 /* Begin PBXFrameworksBuildPhase section */
     E9B5194D52FE4E97BFC3B825 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (
@@ -65,6 +67,7 @@
         A00200000000000000000002 /* Assets.xcassets */,
         A00400000000000000000002 /* LocalCache.swift */,
         A00500000000000000000002 /* ChatPanels.swift */,
+        A00600000000000000000002 /* PrivacyInfo.xcprivacy */,
     ); path = PocketCodex; sourceTree = "<group>"; };
     A55C7DB0F64A4EF883BA62D3 /* Products */ = {isa = PBXGroup; children = (83CD1B0698E0454582C39D09 /* PocketCodex.app */,); name = Products; sourceTree = "<group>"; };
 /* End PBXGroup section */
@@ -106,7 +109,7 @@
     };
 /* End PBXProject section */
 /* Begin PBXResourcesBuildPhase section */
-    5D2D0202B064410ABF231CC2 /* Resources */ = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A00300000000000000000001 /* pocket_codex_bridge.py in Resources */, A00200000000000000000001 /* Assets.xcassets in Resources */,); runOnlyForDeploymentPostprocessing = 0; };
+    5D2D0202B064410ABF231CC2 /* Resources */ = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A00600000000000000000001 /* PrivacyInfo.xcprivacy in Resources */, A00300000000000000000001 /* pocket_codex_bridge.py in Resources */, A00200000000000000000001 /* Assets.xcassets in Resources */,); runOnlyForDeploymentPostprocessing = 0; };
 /* End PBXResourcesBuildPhase section */
 /* Begin PBXSourcesBuildPhase section */
     30EAC7EE207F470EA03C39EC /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
@@ -126,13 +129,13 @@
 /* End PBXSourcesBuildPhase section */
 /* Begin XCBuildConfiguration section */
     1D9EF8AE9F8243658CA96A5A /* Debug */ = {isa = XCBuildConfiguration;       buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CODE_SIGN_STYLE = Automatic; DEBUG_INFORMATION_FORMAT = dwarf; GCC_C_LANGUAGE_STANDARD = gnu17; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Debug; };
-    412FF60D9B04401289C7C125 /* Release */ = {isa = XCBuildConfiguration;       buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CODE_SIGN_STYLE = Automatic; DEBUG_INFORMATION_FORMAT = dwarf; GCC_C_LANGUAGE_STANDARD = gnu17; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Release; };
+    412FF60D9B04401289C7C125 /* Release */ = {isa = XCBuildConfiguration;       buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CODE_SIGN_STYLE = Automatic; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; GCC_C_LANGUAGE_STANDARD = gnu17; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Release; };
     A92847CBF4004056938EC149 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
        ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
        ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
        CLANG_ENABLE_MODULES = YES;
        CODE_SIGN_STYLE = Automatic;
-       CURRENT_PROJECT_VERSION = 1;
+       CURRENT_PROJECT_VERSION = 2;
        DEVELOPMENT_TEAM = "";
        GENERATE_INFOPLIST_FILE = YES;
        INFOPLIST_FILE = PocketCodex/Info.plist;
@@ -159,7 +162,7 @@
        ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
        CLANG_ENABLE_MODULES = YES;
        CODE_SIGN_STYLE = Automatic;
-       CURRENT_PROJECT_VERSION = 1;
+       CURRENT_PROJECT_VERSION = 2;
        DEVELOPMENT_TEAM = "";
        GENERATE_INFOPLIST_FILE = YES;
        INFOPLIST_FILE = PocketCodex/Info.plist;
